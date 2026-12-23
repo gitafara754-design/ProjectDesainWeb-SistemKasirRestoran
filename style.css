@@ -1,0 +1,33 @@
+:root{--hijau:#c2255c;--tua:#8a1c4a;--muda:#ffb3cc}
+body{font-family:Poppins,sans-serif;color:#1f2a26}
+html{scroll-padding-top:70px}
+.navbar{background:var(--tua)}
+.navbar-brand span,.hero span{color:var(--muda)}
+.nav-link.active{font-weight:600}
+.btn-success{--bs-btn-bg:var(--hijau);--bs-btn-border-color:var(--hijau)}
+.nav-pills{--bs-nav-pills-link-active-bg:var(--hijau);--bs-nav-link-color:var(--hijau)}
+.hero{min-height:100vh;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,#5c0f31ee,#5c0f3177),url(img/hero.jpg) center/cover,var(--tua)}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:700}
+.hero p{max-width:480px}
+section{padding:80px 0}
+.abu{background:#fff5f8}
+h2{font-weight:700}
+h2 em{font-style:normal;color:var(--hijau)}
+.foto{position:relative;height:340px;border-radius:16px;background:#fde0ea;display:grid;place-items:center;font-size:6rem;overflow:hidden;box-shadow:12px 12px 0 #f8b8cf}
+.foto img{position:absolute;width:100%;height:100%;object-fit:cover}
+.kotak{background:#ffeaf1;border-radius:10px;padding:16px;height:100%}
+.kotak b{display:block}
+.kartu{background:#fff;border-radius:14px;padding:24px;box-shadow:0 8px 30px #8a1c4a1a;height:100%}
+#fPesan{max-width:760px}
+.card{border:0;box-shadow:0 6px 20px #8a1c4a17;overflow:hidden}
+.card .foto{height:150px;border-radius:0;box-shadow:none;font-size:3.5rem}
+footer{background:var(--tua);color:#fff;text-align:center;padding:24px}
+
+.btn-success,.btn-outline-success{--bs-btn-color:#c2255c;--bs-btn-border-color:#c2255c;--bs-btn-hover-color:#fff;--bs-btn-hover-bg:#a61e4d;--bs-btn-hover-border-color:#a61e4d;--bs-btn-active-color:#fff;--bs-btn-active-bg:#8a1c4a;--bs-btn-active-border-color:#8a1c4a}
+.btn-success{--bs-btn-color:#fff;--bs-btn-bg:#c2255c;--bs-btn-disabled-bg:#c2255c}
+.text-success{color:#c2255c!important}
+.bg-success,.text-bg-success{background-color:#c2255c!important}
+.alert-success{--bs-alert-bg:#ffeaf1;--bs-alert-color:#8a1c4a;--bs-alert-border-color:#f8b8cf;--bs-alert-link-color:#8a1c4a}
+.form-control:focus,.form-select:focus,.form-check-input:focus,.btn:focus-visible{border-color:#e64980;box-shadow:0 0 0 .25rem #e6498040}
+.form-check-input:checked{background-color:#c2255c;border-color:#c2255c}
+a{color:#c2255c}
